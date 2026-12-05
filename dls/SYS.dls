@@ -5,8 +5,6 @@
 /*                                                                                               Par Seb        */
 /****************************************************************************************************************/
 
- #define MSG_METEO_DU_JOUR <->_MSG(type=etat,libelle="Ce matin, il fait $METEO:PEATEMPMETEO_SCE ! Bonne journée !",notif_sms);
-
  #define MSG_DYNAMIQUE         <-> _MSG(type=etat, libelle="message dynamique $SYS:MON_REGISTRE" );
  #define MSG_DYNAMIQUE_GROUPE_1  <-> _MSG(type=etat, libelle="message dynamique 1 du groupe 1 $SYS:MON_REGISTRE", groupe=1 );
  #define MSG_DYNAMIQUE_GROUPE_2  <-> _MSG(type=etat, libelle="message dynamique 2 du groupe 1 $SYS:MON_REGISTRE", groupe=1 );
